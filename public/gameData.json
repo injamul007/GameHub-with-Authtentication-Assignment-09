@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "PlayerUnknown’s Battlegrounds: PUBG",
+    "coverPhoto": "https://i.ibb.co.com/Ps3dM2v1/pubg.png",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG is an intense battle royale game that drops up to 100 players onto an island to fight for survival. Each match starts with a parachute jump and ends with one survivor or squad left standing. Players scavenge for weapons, armor, and vehicles while staying within a shrinking safe zone. Strategy, stealth, and teamwork play a key role in securing victory. The game offers multiple maps, each with unique terrains and weather effects. Realistic graphics and physics make every firefight feel immersive. PUBG introduced the battle royale trend that reshaped online gaming. Players can customize their characters and gear. It supports both solo and squad modes. PUBG constantly adds new events and limited-time modes. The tension builds as the play zone closes in. Every match is unpredictable and adrenaline-fueled. Whether you’re sniping from afar or rushing through buildings, it’s a test of skill and reflexes. The game’s popularity continues to grow with global tournaments. PUBG remains a benchmark for tactical shooters.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Warzone",
+    "coverPhoto": "https://i.ibb.co.com/fV9Nww3s/COD.png",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/warzone",
+    "description": "Call of Duty: Warzone redefines battle royale with cinematic action and military realism. It features large-scale combat in the fictional city of Verdansk and beyond. Players can jump solo or in squads to survive against over 150 others. The Gulag system gives fallen players a second chance to return. Warzone integrates fast-paced gunplay and tactical movement. Vehicles like helicopters, trucks, and ATVs expand strategic options. Looting and loadout systems reward smart planning. The game evolves constantly with new seasons, weapons, and operators. Cross-platform play connects players from consoles and PCs alike. It features stunning visuals powered by the Modern Warfare engine. Sound design adds an immersive layer to every explosion and gunshot. Warzone supports multiple play modes, including Resurgence and Plunder. Skill and teamwork often decide the winner. Its dynamic circle system forces constant repositioning. With its cinematic battles and evolving narrative, Warzone remains a top-tier shooter experience.",
+    "ratings": "4.7",
+    "developer": "Infinity Ward"
+  },
+  {
+    "id": "3",
+    "title": "Fortnite",
+    "coverPhoto": "https://i.ibb.co.com/BK78DVnP/fortnite.png",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite",
+    "description": "Fortnite is a colorful and action-packed battle royale game by Epic Games. It combines fast shooting mechanics with creative building systems. Players drop into a massive island where 100 competitors fight to be the last one standing. The game’s unique building feature allows for constructing forts and defenses mid-battle. Fortnite hosts frequent collaborations with movies, artists, and brands. Seasonal updates completely transform maps and gameplay. The cartoonish visuals hide surprisingly deep tactical play. Players can collect materials and craft structures on the fly. The Battle Pass rewards creativity and persistence. Its emotes and skins have become pop culture icons. Fortnite supports solo, duo, and squad modes. Competitive and casual players both find their niche here. The game’s in-game events draw millions of live viewers. It’s also a social hub with concerts and interactive experiences. Fortnite continues to evolve, blending fun, skill, and creativity into every match.",
+    "ratings": "4.6",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "4",
+    "title": "Apex Legends",
+    "coverPhoto": "https://i.ibb.co.com/RkPc0RgW/apex-legends.png",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "Apex Legends delivers a fast-paced squad-based battle royale set in the Titanfall universe. Players choose from diverse Legends, each with unique abilities and personalities. Communication and coordination are key to success. The ping system revolutionized team gameplay. Its smooth movement system allows sliding, climbing, and tactical repositioning. Apex’s gunplay is sharp, satisfying, and highly competitive. Each match offers new challenges depending on team composition. The maps are designed with verticality and dynamic zones. Players can respawn fallen teammates, encouraging team loyalty. Seasonal events introduce new legends and weapons. The art direction combines sci-fi with realistic elements. Apex rewards quick reflexes and smart tactics alike. The ranking system pushes players toward skill improvement. It’s a game where teamwork truly defines victory. The lore and character development add emotional depth. Apex Legends continues to evolve, setting new standards for competitive shooters.",
+    "ratings": "4.7",
+    "developer": "Respawn Entertainment"
+  },
+  {
+    "id": "5",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/tMMXHT8L/minecraft.png",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/en-us",
+    "description": "Minecraft is a creative sandbox that lets players build, explore, and survive in a pixelated world. Every world is randomly generated and infinite in size. Players can gather resources, craft tools, and construct anything imaginable. It supports multiple modes, including Survival, Creative, and Adventure. The game promotes exploration, innovation, and creativity. Redstone allows players to create complex machines. Players can team up with friends in multiplayer worlds. It’s a platform for learning, teaching, and experimenting. Minecraft’s simplicity hides infinite complexity. Its blocky visuals are iconic and timeless. The modding community adds endless possibilities. Players can explore caves, fight mobs, or build massive cities. It’s equally loved by kids and adults alike. Updates continuously expand the world’s depth and detail. Minecraft is not just a game — it’s a universe of imagination.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "6",
+    "title": "Valorant",
+    "coverPhoto": "https://i.ibb.co.com/rGfCGm5F/valorant.png",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant blends tactical shooting with hero-based abilities for a unique FPS experience. Teams of five face off in fast-paced bomb-planting matches. Each Agent has distinctive skills that influence combat strategy. The gunplay feels precise, inspired by classic shooters like Counter-Strike. Coordination and communication are essential for victory. The maps are balanced and designed for competitive play. Valorant emphasizes teamwork and timing above all. Regular updates introduce new agents and skins. The ranked system keeps gameplay engaging and fair. It’s built for esports with professional-level balance. Agents represent different nationalities and playstyles. Visuals are sleek and futuristic with bright colors. Sound cues provide critical tactical information. The learning curve rewards dedicated players. Valorant has become a dominant name in the competitive FPS scene. Its mix of precision, strategy, and creativity keeps it endlessly replayable.",
+    "ratings": "4.6",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "7",
+    "title": "Grand Theft Auto V",
+    "coverPhoto": "https://i.ibb.co.com/27hSyLxK/gtaV.png",
+    "category": "Action-Adventure",
+    "downloadLink": "https://www.rockstargames.com/gta-v",
+    "description": "Grand Theft Auto V is a sprawling open-world crime epic set in Los Santos. It follows three protagonists — Michael, Franklin, and Trevor — whose lives intertwine through heists and chaos. The world is vast, detailed, and endlessly explorable. Players can switch between characters anytime, changing perspectives mid-story. GTA Online adds multiplayer mayhem with missions, races, and businesses. The game’s realism and satire of modern society stand unmatched. Vehicles, weapons, and customization options abound. Every street corner tells a story. Rockstar’s attention to detail creates an immersive environment. The narrative balances humor, action, and tragedy. Missions range from high-speed chases to stealth infiltration. Soundtrack and voice acting enhance the cinematic feel. Frequent updates keep GTA Online fresh. It’s both a sandbox and a living city. GTA V remains one of the most successful and influential games ever made.",
+    "ratings": "4.9",
+    "developer": "Rockstar Games"
+  },
+  {
+    "id": "8",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "coverPhoto": "https://i.ibb.co.com/dwL5B0rS/zelda.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.zelda.com/breath-of-the-wild/",
+    "description": "The Legend of Zelda: Breath of the Wild revolutionized open-world design. Players step into Link’s shoes to explore the vast kingdom of Hyrule. Every mountain, forest, and ruin invites curiosity and discovery. There are no fixed paths — freedom defines the adventure. The game blends exploration, combat, and puzzle-solving perfectly. Physics-based interactions make every encounter unique. Players can cook, craft, and climb almost anything. Shrines and dungeons reward creativity and intellect. The art style feels like a living painting. The world reacts to weather, time, and player actions. Breath of the Wild encourages experimentation and rewards curiosity. Its soundtrack shifts dynamically to match your journey. The story unfolds organically through exploration. It’s both peaceful and exhilarating. The balance of danger and wonder keeps players hooked. Breath of the Wild stands as one of gaming’s greatest masterpieces.",
+    "ratings": "4.9",
+    "developer": "Nintendo"
+  },
+  {
+    "id": "9",
+    "title": "Cyberpunk 2077",
+    "coverPhoto": "https://i.ibb.co.com/z0g78NM/cyber-Punk.jpg",
+    "category": "RPG",
+    "downloadLink": "https://www.cyberpunk.net/",
+    "description": "Cyberpunk 2077 immerses players in the neon-lit streets of Night City. It’s a first-person RPG about power, identity, and survival. You play as V, a mercenary chasing immortality. The world is massive and alive with futuristic detail. Every district has its culture, danger, and style. The branching storylines offer countless choices and consequences. Deep character customization defines your journey. Combat blends gunplay, hacking, and cybernetic abilities. The narrative is rich with moral ambiguity. Visuals and sound design create a cinematic atmosphere. Keanu Reeves’ portrayal of Johnny Silverhand adds emotional depth. Updates and expansions have refined gameplay immensely. The city’s vertical design encourages exploration and discovery. Music and lighting define its cyberpunk aesthetic. Cyberpunk 2077’s redemption arc showcases developer dedication. Today, it stands as one of the most ambitious RPGs ever created.",
+    "ratings": "4.4",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "10",
+    "title": "Red Dead Redemption 2",
+    "coverPhoto": "https://i.ibb.co.com/TD6hXJqm/RDR2.png",
+    "category": "Action-Adventure",
+    "downloadLink": "https://www.rockstargames.com/reddeadredemption2/",
+    "description": "Red Dead Redemption 2 tells the story of Arthur Morgan and the Van der Linde gang. Set in 1899, it captures the dying days of the American frontier. The game world is breathtakingly detailed and emotionally rich. Players can hunt, rob, fish, and explore vast landscapes. Every NPC feels alive with routines and reactions. The story explores loyalty, morality, and redemption. The dialogue and performances are deeply human. Horses are your loyal companions, customizable and unique. The environment reacts realistically to your actions. Combat is cinematic and grounded. Side missions weave seamlessly into the main narrative. The honor system shapes how the world sees you. Rockstar’s storytelling mastery is at its peak here. Red Dead Online extends the adventure with multiplayer freedom. From snow-capped mountains to dusty plains, the visuals amaze. It’s a once-in-a-generation masterpiece that redefines storytelling in games.",
+    "ratings": "4.9",
+    "developer": "Rockstar Games"
+  },
+  {
+    "id": "11",
+    "title": "God of War: Ragnarök",
+    "coverPhoto": "https://i.ibb.co.com/d0MnHdHy/godOfWar.png",
+    "category": "Action",
+    "downloadLink": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/",
+    "description": "God of War: Ragnarök continues Kratos and Atreus’ journey through Norse mythology. It expands upon the emotional storytelling of its predecessor. The combat blends brutal melee with mythic powers. Players traverse realms filled with gods, monsters, and destiny. The father-son bond drives the game’s emotional core. Environments are stunning and diverse. Every weapon feels weighty and impactful. The puzzles add variety and depth to the adventure. Cinematic camera work enhances immersion. Norse mythology is reimagined with epic scale. Characters are multi-dimensional and memorable. Sound design and music elevate every battle. The story explores fate, love, and sacrifice. Each realm offers unique challenges and secrets. God of War: Ragnarök sets a new standard for narrative-driven action. It’s both a conclusion and a new beginning for Kratos’ legend.",
+    "ratings": "4.9",
+    "developer": "Santa Monica Studio"
+  },
+  {
+    "id": "12",
+    "title": "Elden Ring",
+    "coverPhoto": "https://i.ibb.co.com/ns4sdFSR/Elden-Ring.png",
+    "category": "RPG",
+    "downloadLink": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
+    "description": "Elden Ring combines FromSoftware’s signature challenge with a vast open world. It invites players to explore the Lands Between, a realm of mystery and ruin. The game’s world design rewards exploration and curiosity. Every area hides secrets, dungeons, and powerful foes. Combat offers unmatched freedom with countless weapon builds. The lore, co-written by George R. R. Martin, is deep and cryptic. Players can ride Torrent, a spectral steed, across open plains. The difficulty is demanding but fair. Bosses are monumental, testing skill and patience. The atmosphere balances beauty and despair. Multiplayer allows for co-op and invasions. The world feels alive yet desolate. Every victory feels earned through persistence. Visuals and music create haunting emotion. Elden Ring stands as the ultimate evolution of the Souls formula. It’s a masterpiece that defines modern fantasy gaming.",
+    "ratings": "4.9",
+    "developer": "FromSoftware"
+  }
+]

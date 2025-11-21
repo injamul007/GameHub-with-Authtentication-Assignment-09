@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark, cupcake;
+}
+
+
+.my-btn {
+  @apply btn w-full bg-linear-to-r from-indigo-700 via-purple-800 to-cyan-900 text-white font-semibold border-none hover:scale-105 transition-transform duration-200;
+}
+
+
+
+ /*this styles for community pages*/
+
+:root{
+  --accent-cyan: #00e5ff;
+  --accent-magenta: #ff3cac;
+}
+.input-neon {
+  border: 1px solid rgba(0,229,255,0.12);
+  background: rgba(255,255,255,0.01);
+  color: #eaf2ff;
+}
+.btn-neon {
+  box-shadow: 0 10px 30px rgba(0,229,255,0.06);
+}
+.btn-neon-primary {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-magenta));
+  color: black;
+}
